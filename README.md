@@ -40,6 +40,7 @@ update` or you will be missing changes to the `cmake-common` repository.*
 > [!TIP]
 > An advantage of doing a cmake build is that the generated Makefile will get targets to build individual standard library modules.
 > For instance `make seq-module-File` will then only build the File module for sequential code.
+> When using cmake do not forget to also build the `create-sac2crc-file` target to make the stdlib known to sac2c. 
 
 Variables that can be passed to CMake
 =========================================
