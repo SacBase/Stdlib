@@ -295,9 +295,9 @@ inline bool, string fscanstring(TermFile &stream, int length)
 #define SCAN_S(typ, _postfix, fmt, _zval, _oval)                               \
 inline bool, typ scan##typ()                                                   \
 {                                                                              \
-  typ res;                                                                     \
-  success, res = TermFile::scanf(QUOTE(%format));                              \
-  return (success==1, res);                                                    \
+    typ res;                                                                   \
+    success, res = TermFile::scanf(QUOTE(%fmt));                               \
+    return (success == 1, res);                                                \
 }
 
 NUM(SCAN_S)
